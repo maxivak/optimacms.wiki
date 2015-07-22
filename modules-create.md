@@ -26,10 +26,25 @@ end
 
 ```
 
-## Controllers
+The engine will have an isolated namespace, i.e. 
+```ruby
+# lib/cms_module_news/engine.rb
 
+module CmsModuleNews
+  class Engine < ::Rails::Engine
+    isolate_namespace CmsModuleNews
 
-Create necessary controllers and views in engine
+    ...
+  end
+end
+
+```
+
+## Engine functionality
+
+Write the functionality of your engine as usual in models/controllers/views.
+
+Controller:
 
 ```
 # app/controllers/admin/news_controller.rb
@@ -41,4 +56,98 @@ class CmsModuleNews::Admin::NewsController < Optimacms::Admin::AdminBaseControll
 
   # your code here
 end
+```
 
+View:
+```ruby
+# app/views/cms_module_news/admin/news/index.html.haml
+
+%h1 News
+
+list of news...
+
+```
+
+
+## Build and push gem
+
+Build and push your gem to be available for the world.
+
+
+Run from the engine's directory:
+```ruby
+gem build cms_module_news.gemspec
+```
+
+install locally:
+```ruby
+gem install ./cms_module_news-0.0.1.gem
+```
+
+and push to rubygems.org:
+```ruby
+gem push cms_module_news-0.0.1.gem
+```
+
+
+
+## Integrate the new module to main app
+
+Use the created module in the main app.
+
+Gemfile:
+```ruby
+
+gem 'optimacms'
+gem 'cms_module_news'
+
+# all other gems
+
+```
+
+
+routes.rb:
+```ruby
+Rails.application.routes.draw do
+  # cms_module_news devise
+  devise_for :cms_admin_users, Optimacms::Devise.config
+
+  # app's routes
+  #get '/', to: 'home#index', as: :home
+
+  #resources :services
+
+  # CMS and modules - the LAST ROWS
+  mount CmsModuleNews::Engine => "/", :as => "cms_news"
+  mount Optimacms::Engine => "/", :as => "cms"
+
+end
+
+```
+
+
+Add links to the admin menu:
+```ruby
+# lib/optimacms/admin_menu/admin_menu.rb
+
+module Optimacms
+  module AdminMenu
+    class AdminMenu
+      include Optimacms::Concerns::AdminMenu::AdminMenu
+
+      def self.get_menu_custom
+
+        [
+            {title: 'News', route: nil, submenu: [
+                {title: 'News', url: CmsModuleNews::Engine.routes.url_helpers.admin_news_index_path}
+            ]
+            }
+
+        ]
+      end
+
+    end
+  end
+end
+
+```
