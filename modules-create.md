@@ -151,3 +151,21 @@ module Optimacms
 end
 
 ```
+
+Make admin_menu.rb file autoloaded:
+
+```
+# config/application.rb
+...
+
+module Dummy
+  class Application < Rails::Application
+    ...
+    #
+    config.autoload_paths += Dir["#{config.root}/lib/**/"]
+
+  end
+end
+
+
+```
