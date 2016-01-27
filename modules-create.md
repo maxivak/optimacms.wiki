@@ -1,13 +1,13 @@
 # Create modules for OptimaCMS
 This guide shows how to create your own engine (or so-called module) to extend the functionality of OptimaCMS.
 
-
-# Create module
-
-This guide shows how to create your own engine (or so-called module) to extend the functionality of OptimaCMS.
-
-This module will add some pages to the CMS admin area.
 In this simple example, the engine will add news.
+
+This module will add some pages to the CMS admin area:
+* /cmsadmin/news - index
+* /cmsadmin/news/:id/ - show news item
+* and so on
+
 
 ## Generate engine
 
