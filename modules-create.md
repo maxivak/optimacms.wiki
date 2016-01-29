@@ -44,6 +44,7 @@ end
 
 ```
 
+
 ## Engine functionality
 
 Write the functionality of your engine as usual in models/controllers/views.
@@ -71,6 +72,10 @@ View:
 list of news...
 
 ```
+
+## Migrations
+
+### Generator for copying migrations
 
 
 ## Build and push gem
@@ -108,6 +113,18 @@ gem 'cms_module_news'
 # all other gems
 
 ```
+
+migrations:
+```
+rails g optimacms_news:install
+```
+This will copy migration files to the main application.
+
+run rake task to apply migrations:
+```
+rake db:migrate
+```
+
 
 
 routes.rb:
