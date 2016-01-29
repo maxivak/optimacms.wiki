@@ -1,1 +1,1 @@
-* [Options](https://github.com/maxivak/simple_options)
+* [Options](https://github.com/maxivak/simple_options) - edit settings (properties) for your application
