@@ -11,4 +11,5 @@
 
 # Developer Guide
 
+* [How it works](how-dev)
 * [Create modules for OptimaCMS](modules-create)
