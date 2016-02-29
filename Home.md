@@ -6,8 +6,8 @@
 
 # User guide
 
-# Plugins
-* [Plugins for OptimaCMS](plugins-list)
+# Gems for CMS
+* [Gems for OptimaCMS](plugins-list)
 
 # Developer Guide
 
