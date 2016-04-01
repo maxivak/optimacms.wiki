@@ -1,5 +1,4 @@
 
-
 # Routes namespace
 
 There are two options to manage namespaces:
@@ -57,3 +56,21 @@ mount Optimacms::Engine => '/cms'
 ```
 
 Then admin area will be accessible by `/cms/myadmin`
+
+
+### Extend admin area
+
+routes.rb
+
+```
+  # extend admin area
+  scope '/'+Optimacms.main_namespace+'/'+Optimacms.admin_namespace, module: "optimacms" do
+    namespace :admin do
+      resources :news do
+        collection do
+          post 'search'
+        end
+      end
+    end
+  end
+```
