@@ -2,6 +2,15 @@
 
 # Routes namespace
 
+There are two options to manage namespaces:
+
+```
+# config/initializers/optimacms.rb
+
+Optimacms.main_namespace = ''
+Optimacms.admin_namespace = 'admin'
+```
+
 ## Global namespace
 
 Make OptimaCMS process ALL routes:
