@@ -1,7 +1,7 @@
 
 # Routes namespace
 
-* Global namespace
+## Global namespace
 
 Make OptimaCMS process ALL routes:
 
@@ -17,7 +17,7 @@ All URLs like `/`, `/anypage` will be processed by CMS.
 Admin area is accessible by `/admin`.
 
 
-* Custom namespace
+## Custom namespace
 Set in `config/initializers/optimacms.rb`:
 
 ```
@@ -32,7 +32,7 @@ mount Optimacms::Engine => '/cms'
 Then OptimaCMS will process only URLs starting with `/cms/_any_part_here`
 
 
-* Admin area
+## Admin area
 
 change in `config/initializers/optimacms.rb`:
 
