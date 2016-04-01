@@ -8,7 +8,7 @@ Make OptimaCMS process ALL routes:
 ```
 # routes.rb
 
-  mount Optimacms::Engine => '/'
+mount Optimacms::Engine => '/'
 
 ```
 
@@ -26,10 +26,10 @@ Optimacms.main_namespace = 'cms'
 
 routes.rb:
 ```
-  mount Optimacms::Engine => '/cms'
+mount Optimacms::Engine => '/cms'
 ```
 
-Then 
+Then OptimaCMS will process only URLs starting with `/cms/_any_part_here`
 
 
 * Admin area
@@ -43,7 +43,7 @@ Optimacms.admin_namespace = 'myadmin'
 
 routes.rb:
 ```
-  mount Optimacms::Engine => '/cms'
+mount Optimacms::Engine => '/cms'
 ```
 
 Then admin area will be accessible by `/cms/myadmin`
