@@ -9,6 +9,9 @@
 # Gems for CMS
 * [Gems for OptimaCMS](plugins-list)
 
+# Customization
+* [Main menu](custom-main-menu)
+
 # Developer Guide
 
 * [How it works](how-dev)
