@@ -2,6 +2,8 @@
 
 * [Getting started](getting-started)
 * [Configuration](install-configuration)
+
+# Deployment
 * [Deployment](deployment)
 
 # User guide
