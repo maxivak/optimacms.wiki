@@ -17,6 +17,7 @@
 
 # Features
 
-* [How it works](how-dev)
+* [How it works. For developers](how-dev)
+* [Links](cms-links)
 * [Multilingual support](multilingual)
 * [Create modules for OptimaCMS](modules-create)
