@@ -17,4 +17,5 @@
 # Developer Guide
 
 * [How it works](how-dev)
+* [Multilingual support](multilingual)
 * [Create modules for OptimaCMS](modules-create)
