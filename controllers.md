@@ -5,7 +5,7 @@
 
 * SiteBaseController - base controller for pages processed by CMS
 
-* add your custom to SiteBaseController controller
+* add your custom code to SiteBaseController controller
 
 
 ```
@@ -27,3 +27,5 @@ class SiteBaseController  < BaseController
 end
 
 ```
+
+this code  will work for all pages - both text pages and pages with your controller.
