@@ -13,8 +13,9 @@
 
 # Customization
 * [Main menu](custom-main-menu)
+* [Controllers](controllers)
 
-# Developer Guide
+# Features
 
 * [How it works](how-dev)
 * [Multilingual support](multilingual)
