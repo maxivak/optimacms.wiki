@@ -2,11 +2,9 @@
 
 ## Overview
 
-## Languages
-
+Languages
 * table cms_languages
 
-## Create page 
 
 Page:
 * check "Translated" checkbox for the page
@@ -21,7 +19,21 @@ product/:id/description-:lang - product description page
 * specify template
 
 Template:
-* there 
+* There are two ways of translating content:
+    * translate the whole template so it will be a separate template for each language;
+    * have one template for every language and translate content on a page using blocks and/or resources.
+
+
+Translated template:
+* check "Translated" checkbox
+* it will generated files on disk like 'textpages/about.en.html.haml', 'textpages/about.ru.html.haml', etc
+* edit content for each language
+
+
+Resources:
+* use translated resources
+
+
 
 ## Links
 
@@ -32,3 +44,7 @@ site_page_path('about')
 ```
 
 depending on the current language it will make URL like '/en/about' or '/ru/about'
+
+
+## Resources
+* see [resources](resources)
