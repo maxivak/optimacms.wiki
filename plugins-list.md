@@ -1,1 +1,3 @@
-* [Options](https://github.com/maxivak/simple_options) - edit settings (properties) for your application
+* [Options](https://github.com/maxivak/optimacms_options) - edit settings (properties) for your application
+
+* [Backups](https://github.com/maxivak/optimacms_backups) - manage backups
