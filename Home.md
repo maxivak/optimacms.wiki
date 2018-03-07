@@ -2,8 +2,7 @@ moved to [Rails base app with OptimaCMS](https://github.com/maxivak/rails-base-a
 
 # Installation
 
-* [Getting started](getting-started)
-* [Configuration](install-configuration)
+
 
 # Deployment
 * [Deployment](deployment)
