@@ -3,12 +3,6 @@ moved to [Rails base app with OptimaCMS](https://github.com/maxivak/rails-base-a
 
 
 
-# User guide
-
-
-
-# Customization
-* [Controllers](controllers)
 
 # Features
 
