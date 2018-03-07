@@ -5,8 +5,7 @@ moved to [Rails base app with OptimaCMS](https://github.com/maxivak/rails-base-a
 
 # User guide
 
-# Gems for CMS
-* [Gems for OptimaCMS](plugins-list)
+
 
 # Customization
 * [Controllers](controllers)
