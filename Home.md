@@ -9,7 +9,6 @@ moved to [Rails base app with OptimaCMS](https://github.com/maxivak/rails-base-a
 * [Gems for OptimaCMS](plugins-list)
 
 # Customization
-* [Main menu](custom-main-menu)
 * [Controllers](controllers)
 
 # Features
