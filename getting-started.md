@@ -1,0 +1,1 @@
+* use Rails base app - see [wiki](https://github.com/maxivak/rails-base-app/wiki)
